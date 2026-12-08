@@ -1,0 +1,3 @@
+merchant_familiarity,total_transactions,fraudulent_transactions,average_amount,fraud_rate,financial_exposure
+Existing Merchant,806736,3535,69.83123883153844,0.4381854782729418,1811075.29
+New Merchant,474371,3853,71.3774501813981,0.8122334628381583,2107623.22

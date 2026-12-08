@@ -1,0 +1,3 @@
+gender,total_transactions,fraudulent_transactions,fraud_rate,financial_exposure
+Female,703492,3687,0.5240997765433011,1821812.51
+Male,577615,3701,0.6407382079759009,2096886.0

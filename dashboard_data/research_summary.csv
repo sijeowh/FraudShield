@@ -1,0 +1,13 @@
+metric,value
+Total Dataset Transactions,1852394.0
+Training Transactions,1296675.0
+Testing Transactions,555719.0
+Adult Training Transactions,1281107.0
+Unique Adult Cardholders,975.0
+Transactions Aged 65+,193658.0
+Unique Cardholders Aged 65+,206.0
+Adult Fraudulent Transactions,7388.0
+Fraudulent Transactions Aged 65+,1438.0
+Overall Adult Fraud Rate (%),0.576688754335118
+Total Financial Exposure (USD),3918698.51
+Older Adult Financial Exposure (USD),821277.02
